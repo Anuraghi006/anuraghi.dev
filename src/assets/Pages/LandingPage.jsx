@@ -32,7 +32,7 @@ export default function LandingPage() {
 
             <Col md={6} className="text-center">
               <Image 
-                src="./src/assets/off.png" 
+                src="https://i.postimg.cc/d0H9f4sN/off.png" 
                 roundedCircle
                 alt="Anuraghi Profile" 
                 className="img-fluid shadow-lg p-2 bg-white"
