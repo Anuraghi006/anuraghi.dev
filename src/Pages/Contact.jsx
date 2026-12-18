@@ -5,7 +5,6 @@ export default function Contact() {
   return (
     <Container id="contact" className="py-5">
       <div className="text-center mb-5">
-        <Badge bg="primary" className="px-3 py-2 mb-2 shadow-sm">Let's Connect</Badge>
         <h2 className="fw-bold display-6">Get In Touch</h2>
         <p className="text-muted">Have a project in mind or want to collaborate? Reach out!</p>
       </div>

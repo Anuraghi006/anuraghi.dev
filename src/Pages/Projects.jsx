@@ -132,6 +132,37 @@ export default function Projects() {
             </Card.Body>
           </Card>
         </Col>
+
+        {/* Project Card 5: Course Management System */}
+        <Col lg={6} md={6}>
+          <Card className="h-100 border-0 shadow-lg rounded-4 overflow-hidden">
+            <Card.Header className="bg-info text-dark py-4 text-center">
+              <Card.Title as="h4" className="fw-bold mb-0">Course Management System</Card.Title>
+            </Card.Header>
+            <Card.Body className="d-flex flex-column justify-content-between p-4">
+              <div>
+                <Card.Text className="text-secondary mb-4">
+                  A web application for browsing, managing, and organizing courses with a responsive interface and smooth navigation.
+                </Card.Text>
+                <div className="d-flex flex-wrap gap-2 mb-4">
+                  <Badge bg="light" text="dark" className="border px-2 py-1">React</Badge>
+                  <Badge bg="light" text="dark" className="border px-2 py-1">JavaScript</Badge>
+                  <Badge bg="light" text="dark" className="border px-2 py-1">Bootstrap</Badge>
+                  <Badge bg="light" text="dark" className="border px-2 py-1">Vercel</Badge>
+                </div>
+              </div>
+              <Button 
+                href="https://course-management-fe-blush.vercel.app/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                variant="outline-info" 
+                className="w-100 rounded-pill fw-semibold text-dark"
+              >
+                View Live Demo
+              </Button>
+            </Card.Body>
+          </Card>
+        </Col>
       </Row>
     </Container>
   )

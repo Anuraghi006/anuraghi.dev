@@ -21,10 +21,10 @@ export default function LandingPage() {
                 I build modern, user-friendly web platforms designed to solve real-world problems through sleek UI and dependable functionality. Whether developing dynamic web applications, designing RESTful APIs, or integrating intelligent data-driven features, my goal is to create meaningful software that makes a difference.
               </p>
               <div className="d-flex gap-3">
-                <Button variant="primary" size="lg" className="rounded-pill px-4 shadow" href="/projects">
+                <Button variant="primary" size="lg" className="rounded-pill px-4 shadow" href="./projects">
                   View Projects
                 </Button>
-                <Button variant="outline-dark" size="lg" className="rounded-pill px-4" href="/contact">
+                <Button variant="outline-dark" size="lg" className="rounded-pill px-4" href="./contact">
                   Contact Me
                 </Button>
               </div>

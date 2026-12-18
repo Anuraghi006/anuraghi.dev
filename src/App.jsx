@@ -1,14 +1,14 @@
 import './App.css'
 import { Routes, Route } from 'react-router-dom'
-import Header from './assets/Components/Header'
-import Footer from './assets/Components/Footer'
-import LandingPage from './assets/Pages/LandingPage'
-import About from './assets/Pages/About'
-import Skills from './assets/Pages/Skills'
-import Projects from './assets/Pages/Projects'
-import Education from './assets/Pages/Education'
-import Contact from './assets/Pages/Contact'
-
+import Header from './Components/Header'
+import Footer from './Components/Footer'
+import LandingPage from './Pages/LandingPage'
+import About from './Pages/About'
+import Skills from './Pages/Skills'
+import Projects from './Pages/Projects'
+import Education from './Pages/Education'
+import Contact from './Pages/Contact'
+import ChatBot from "./Components/ChatBot";
 function App() {
   return (
     <>
@@ -22,6 +22,7 @@ function App() {
         <Route path='/contact' element={<Contact />} />
       </Routes>
       <Footer />
+        <ChatBot />
     </>
   )
 }

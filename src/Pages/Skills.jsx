@@ -114,15 +114,80 @@ export default function Skills() {
             <Card.Body>
               <div className="d-flex justify-content-between align-items-center mb-2">
                 <span className="fw-bold fs-5 text-dark">React.js</span>
-                <Badge bg="info" text="dark">30%</Badge>
+                <Badge bg="info" text="dark">80%</Badge>
               </div>
               <Card.Text className="text-muted small mb-3">
                 Building interactive, component-based single-page applications and managing state.
               </Card.Text>
-              <ProgressBar now={30} variant="info" animated style={{ height: '8px' }} />
+              <ProgressBar now={80} variant="info" animated style={{ height: '8px' }} />
             </Card.Body>
           </Card>
         </Col>
+
+        {/* Redux / Redux Toolkit */}
+        <Col md={6} lg={4}>
+          <Card className="border-0 shadow-sm h-100 p-3 rounded-4">
+            <Card.Body>
+              <div className="d-flex justify-content-between align-items-center mb-2">
+                <span className="fw-bold fs-5 text-dark">Redux & Redux Toolkit</span>
+                <Badge bg="secondary">50%</Badge>
+              </div>
+              <Card.Text className="text-muted small mb-3">
+                Managing predictable global application state, slices, and async actions across React apps.
+              </Card.Text>
+              <ProgressBar now={50} variant="secondary" animated style={{ height: '8px' }} />
+            </Card.Body>
+          </Card>
+        </Col>
+
+        {/* MongoDB */}
+        <Col md={6} lg={4}>
+          <Card className="border-0 shadow-sm h-100 p-3 rounded-4">
+            <Card.Body>
+              <div className="d-flex justify-content-between align-items-center mb-2">
+                <span className="fw-bold fs-5 text-dark">MongoDB</span>
+                <Badge bg="success">80%</Badge>
+              </div>
+              <Card.Text className="text-muted small mb-3">
+                Designing document schemas, querying collections, and modeling data with Mongoose.
+              </Card.Text>
+              <ProgressBar now={95} variant="success" animated style={{ height: '8px' }} />
+            </Card.Body>
+          </Card>
+        </Col>
+
+        {/* Node.js */}
+        <Col md={6} lg={4}>
+          <Card className="border-0 shadow-sm h-100 p-3 rounded-4">
+            <Card.Body>
+              <div className="d-flex justify-content-between align-items-center mb-2">
+                <span className="fw-bold fs-5 text-dark">Node.js</span>
+                <Badge bg="success">80%</Badge>
+              </div>
+              <Card.Text className="text-muted small mb-3">
+                Building server-side JavaScript logic, REST APIs, and backend workflows.
+              </Card.Text>
+              <ProgressBar now={85} variant="success" animated style={{ height: '8px' }} />
+            </Card.Body>
+          </Card>
+        </Col>
+
+        {/* Next.js */}
+        <Col md={6} lg={4}>
+          <Card className="border-0 shadow-sm h-100 p-3 rounded-4">
+            <Card.Body>
+              <div className="d-flex justify-content-between align-items-center mb-2">
+                <span className="fw-bold fs-5 text-dark">Next.js</span>
+                <Badge bg="dark">50%</Badge>
+              </div>
+              <Card.Text className="text-muted small mb-3">
+                Developing full-stack React applications with App Router, API routes, and server rendering.
+              </Card.Text>
+              <ProgressBar now={50} variant="dark" animated style={{ height: '8px' }} />
+            </Card.Body>
+          </Card>
+        </Col>
+
       </Row>
     </Container>
   )
